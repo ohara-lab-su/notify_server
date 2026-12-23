@@ -1,5 +1,7 @@
 # notify
 
+<!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/notify_server/blob/main/README.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/notify_server/blob/main/README.ja.md)
 
@@ -11,9 +13,10 @@ A Python package that sends notification requests from a computing machine to a 
 
 No email account credentials, SMTP passwords, or app passwords are stored on the computing machine. Email is sent exclusively from the PC.
 
-## v0.1.0
+## Configure notifications
 
-Version 0.1.0 introduces `configure()` to make it easier to send notifications from calculation scripts. Server settings can also be passed directly to `NotifyConfig`, rather than being supplied only through environment variables.
+Use `configure()` to set the notification destination in a calculation
+script. Server settings can also be passed directly to `NotifyConfig`.
 
 ### Computing machine
 
