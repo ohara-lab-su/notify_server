@@ -1,5 +1,7 @@
 # notify
 
+<!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/notify_server/blob/main/README.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/notify_server/blob/main/README.ja.md)
 
@@ -15,11 +17,10 @@
 パスワード、アプリパスワードを置きません。メール送信は PC
 側だけで行います。
 
-## v0.1.0
+## 通知の設定
 
-v0.1.0 では、計算スクリプトから通知を簡単に呼び出せるように
-`configure()` を追加しました。また、サーバー設定を環境変数だけでなく
-`NotifyConfig` へ直接指定できるようにしました。
+計算スクリプトでは `configure()` で通知先を設定します。サーバー側の設定は
+`NotifyConfig` に直接渡すこともできます。
 
 ### 計算機側
 
