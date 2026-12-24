@@ -213,3 +213,7 @@ NOTIFY_PORT
 REST
 サーバーをインターネットへ直接公開することは前提としていません。外部ネットワークから利用する場合は、VPN、SSH
 トンネル、ファイアウォール、HTTPS 等を別途使用してください。
+
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
