@@ -197,3 +197,7 @@ Explicitly supplied values take precedence over environment variables.
 The computing machine requires only the notification server URL and a shared token. Email account credentials and SMTP authentication information remain on the PC.
 
 The REST server is not intended to be exposed directly to the internet. For access from external networks, use additional protections such as a VPN, SSH tunnel, firewall, or HTTPS.
+
+## Author
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
